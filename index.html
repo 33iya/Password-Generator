@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Password Generator Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<div class="container">
+
+<div class="logo">
+<i class="fa-solid fa-shield-halved"></i>
+</div>
+
+<h1>Password Generator Pro</h1>
+
+<p class="subtitle">
+Generate Secure & Strong Passwords
+</p>
+
+<div class="password-box">
+
+<input
+type="text"
+id="password"
+readonly
+placeholder="Generate your password">
+
+<button id="copyBtn">
+<i class="fa-regular fa-copy"></i>
+</button>
+
+</div>
+
+<div class="setting">
+
+<label>
+Password Length :
+<span id="lengthValue">12</span>
+</label>
+
+<input
+type="range"
+id="length"
+min="4"
+max="30"
+value="12">
+
+</div>
+
+<div class="checkbox-group">
+
+<label>
+<input
+type="checkbox"
+id="uppercase"
+checked>
+
+Uppercase Letters
+</label>
+
+<label>
+<input
+type="checkbox"
+id="lowercase"
+checked>
+
+Lowercase Letters
+</label>
+
+<label>
+<input
+type="checkbox"
+id="numbers"
+checked>
+
+Numbers
+</label>
+
+<label>
+<input
+type="checkbox"
+id="symbols"
+checked>
+
+Symbols
+</label>
+
+</div>
+
+<div class="strength-section">
+
+<div class="strength-text">
+
+<span>Password Strength</span>
+
+<span id="strengthText">
+Strong
+</span>
+
+</div>
+
+<div class="strength-bar">
+<div id="strengthFill"></div>
+</div>
+
+</div>
+
+<button
+class="generate-btn"
+id="generateBtn">
+
+<i class="fa-solid fa-bolt"></i>
+
+Generate Password
+
+</button>
+
+<div class="extra-buttons">
+
+<button id="themeBtn">
+
+🌙 Theme
+
+</button>
+
+<button id="clearHistory">
+
+🗑 Clear
+
+</button>
+
+<button id="downloadBtn">
+
+⬇ CSV
+
+</button>
+
+</div>
+
+<div class="history">
+
+<h3>
+<i class="fa-solid fa-clock-rotate-left"></i>
+Recent Passwords
+</h3>
+
+<ul id="historyList"></ul>
+
+</div>
+
+</div>
+
+<div id="toast">
+
+Password Copied Successfully
+
+</div>
+
+<footer>
+
+Made with ❤️ by Priya Kumari
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
